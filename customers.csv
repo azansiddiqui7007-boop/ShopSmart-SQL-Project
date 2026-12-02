@@ -1,0 +1,201 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,acquisition_channel
+1,Ayesha,Singh,ayesha.singh1@example.com,9332181960,Jhansi,Uttar Pradesh,2023-07-01,Organic Search
+2,Karan,Yadav,karan.yadav2@example.com,9838637940,Pune,Maharashtra,2023-07-02,Instagram
+3,Sana,Das,sana.das3@example.com,9351161559,Indore,Madhya Pradesh,2023-07-03,Organic Search
+4,Fatima,Chauhan,fatima.chauhan4@example.com,9618495931,Pune,Maharashtra,2023-07-04,Email
+5,Imran,Mehta,imran.mehta5@example.com,9164752553,Lucknow,Uttar Pradesh,2023-07-05,Facebook
+6,Sana,Gupta,sana.gupta6@example.com,9832764835,Bengaluru,Karnataka,2023-07-06,Organic Search
+7,Imran,Verma,imran.verma7@example.com,9413953767,Kolkata,West Bengal,2023-07-07,Facebook
+8,Sai,Yadav,sai.yadav8@example.com,9496965328,Chennai,Tamil Nadu,2023-07-08,Organic Search
+9,Meera,Verma,meera.verma9@example.com,9269166978,Jaipur,Rajasthan,2023-07-09,Referral
+10,Nisha,Sharma,nisha.sharma10@example.com,9845146270,Hyderabad,Telangana,2023-07-10,Email
+11,Azan,Tiwari,azan.tiwari11@example.com,9148932528,Kolkata,West Bengal,2023-07-11,Referral
+12,Simran,Sharma,simran.sharma12@example.com,9015430391,Bengaluru,Karnataka,2023-07-12,Email
+13,Anjali,Gupta,anjali.gupta13@example.com,9227824896,Kolkata,West Bengal,2023-07-13,Referral
+14,Meera,Siddiqui,meera.siddiqui14@example.com,9578713315,Chennai,Tamil Nadu,2023-07-14,Referral
+15,Sneha,Yadav,sneha.yadav15@example.com,9103105183,Bengaluru,Karnataka,2023-07-15,Email
+16,Anjali,Siddiqui,anjali.siddiqui16@example.com,9997376311,Pune,Maharashtra,2023-07-16,Google Ads
+17,Amit,Das,amit.das17@example.com,9010651333,Delhi,Delhi,2023-07-17,Google Ads
+18,Sai,Das,sai.das18@example.com,9317810801,Kanpur,Uttar Pradesh,2023-07-18,Instagram
+19,Rohan,Das,rohan.das19@example.com,9602606474,Mumbai,Maharashtra,2023-07-19,Email
+20,Fatima,Pandey,fatima.pandey20@example.com,9234309805,Hyderabad,Telangana,2023-07-20,Organic Search
+21,Kavya,Mishra,kavya.mishra21@example.com,9820812191,Pune,Maharashtra,2023-07-21,Instagram
+22,Vikas,Singh,vikas.singh22@example.com,9990916998,Ahmedabad,Gujarat,2023-07-22,Facebook
+23,Karan,Reddy,karan.reddy23@example.com,9247510799,Gwalior,Madhya Pradesh,2023-07-23,Organic Search
+24,Sneha,Siddiqui,sneha.siddiqui24@example.com,9513542784,Pune,Maharashtra,2023-07-24,Email
+25,Pooja,Sharma,pooja.sharma25@example.com,9412411824,Hyderabad,Telangana,2023-07-25,Referral
+26,Karan,Reddy,karan.reddy26@example.com,9487401640,Gwalior,Madhya Pradesh,2023-07-26,Facebook
+27,Meera,Khan,meera.khan27@example.com,9278680112,Hyderabad,Telangana,2023-07-27,Organic Search
+28,Divya,Nair,divya.nair28@example.com,9620450533,Bengaluru,Karnataka,2023-07-28,Organic Search
+29,Amit,Pandey,amit.pandey29@example.com,9923226025,Ahmedabad,Gujarat,2023-07-29,Google Ads
+30,Isha,Yadav,isha.yadav30@example.com,9160733754,Bhopal,Madhya Pradesh,2023-07-30,Instagram
+31,Imran,Sharma,imran.sharma31@example.com,9541458685,Hyderabad,Telangana,2023-07-31,Organic Search
+32,Tanvi,Patel,tanvi.patel32@example.com,9401965569,Kanpur,Uttar Pradesh,2023-08-01,Organic Search
+33,Vikas,Joshi,vikas.joshi33@example.com,9608835615,Gwalior,Madhya Pradesh,2023-08-02,Facebook
+34,Zoya,Singh,zoya.singh34@example.com,9846564823,Chennai,Tamil Nadu,2023-08-03,Email
+35,Vikas,Ansari,vikas.ansari35@example.com,9680443699,Bengaluru,Karnataka,2023-08-04,Facebook
+36,Priya,Chauhan,priya.chauhan36@example.com,9872148951,Mumbai,Maharashtra,2023-08-05,Instagram
+37,Zoya,Mehta,zoya.mehta37@example.com,9200379176,Gwalior,Madhya Pradesh,2023-08-06,Referral
+38,Karan,Iyer,karan.iyer38@example.com,9201632870,Mumbai,Maharashtra,2023-08-07,Instagram
+39,Simran,Singh,simran.singh39@example.com,9788957986,Mumbai,Maharashtra,2023-08-08,Referral
+40,Priya,Ansari,priya.ansari40@example.com,9743487347,Chennai,Tamil Nadu,2023-08-09,Email
+41,Faizan,Yadav,faizan.yadav41@example.com,9812236231,Bhopal,Madhya Pradesh,2023-08-10,Google Ads
+42,Rahul,Pandey,rahul.pandey42@example.com,9366909670,Mumbai,Maharashtra,2023-08-11,Facebook
+43,Meera,Iyer,meera.iyer43@example.com,9688937346,Jaipur,Rajasthan,2023-08-12,Organic Search
+44,Vikas,Reddy,vikas.reddy44@example.com,9627298069,Hyderabad,Telangana,2023-08-13,Email
+45,Aarav,Gupta,aarav.gupta45@example.com,9720465375,Hyderabad,Telangana,2023-08-14,Google Ads
+46,Azan,Das,azan.das46@example.com,9708053100,Bhopal,Madhya Pradesh,2023-08-15,Instagram
+47,Divya,Sharma,divya.sharma47@example.com,9271937452,Bengaluru,Karnataka,2023-08-16,Referral
+48,Fatima,Singh,fatima.singh48@example.com,9419049663,Kolkata,West Bengal,2023-08-17,Referral
+49,Sana,Yadav,sana.yadav49@example.com,9491905865,Lucknow,Uttar Pradesh,2023-08-18,Referral
+50,Ayesha,Reddy,ayesha.reddy50@example.com,9716572628,Jhansi,Uttar Pradesh,2023-08-19,Facebook
+51,Riya,Pandey,riya.pandey51@example.com,9694531473,Kolkata,West Bengal,2023-08-20,Google Ads
+52,Kavya,Kapoor,kavya.kapoor52@example.com,9075273545,Hyderabad,Telangana,2023-08-21,Referral
+53,Sana,Patel,sana.patel53@example.com,,Pune,Maharashtra,2023-08-22,Organic Search
+54,Imran,Das,imran.das54@example.com,9377701436,Mumbai,Maharashtra,2023-08-23,Instagram
+55,Faizan,Joshi,faizan.joshi55@example.com,9856855744,Indore,Madhya Pradesh,2023-08-24,Instagram
+56,Arjun,Siddiqui,arjun.siddiqui56@example.com,9823374989,Indore,Madhya Pradesh,2023-08-25,Organic Search
+57,Divya,Siddiqui,divya.siddiqui57@example.com,9240824008,Bhopal,Madhya Pradesh,2023-08-26,Email
+58,Sai,Mishra,sai.mishra58@example.com,9947775204,Lucknow,Uttar Pradesh,2023-08-27,Google Ads
+59,Arjun,Gupta,arjun.gupta59@example.com,9902294131,Delhi,Delhi,2023-08-28,Google Ads
+60,Riya,Kapoor,riya.kapoor60@example.com,9867749649,Kolkata,West Bengal,2023-08-29,Organic Search
+61,Riya,Singh,riya.singh61@example.com,9341232812,Kolkata,West Bengal,2023-08-30,Google Ads
+62,Priya,Kapoor,priya.kapoor62@example.com,9344713493,Mumbai,Maharashtra,2023-08-31,Organic Search
+63,Sneha,Yadav,sneha.yadav63@example.com,9421024994,Hyderabad,Telangana,2023-09-01,Organic Search
+64,Priya,Mehta,priya.mehta64@example.com,9488771906,Chennai,Tamil Nadu,2023-09-02,Facebook
+65,Riya,Patel,riya.patel65@example.com,,Jhansi,Uttar Pradesh,2023-09-03,Referral
+66,Kavya,Sharma,kavya.sharma66@example.com,9490278742,Kolkata,West Bengal,2023-09-04,Google Ads
+67,Ayesha,Mishra,ayesha.mishra67@example.com,9655125674,Lucknow,Uttar Pradesh,2023-09-05,Google Ads
+68,Divya,Pandey,divya.pandey68@example.com,9545168087,Jhansi,Uttar Pradesh,2023-09-06,Organic Search
+69,Karan,Tiwari,karan.tiwari69@example.com,9770348247,Indore,Madhya Pradesh,2023-09-07,Google Ads
+70,Arjun,Sharma,arjun.sharma70@example.com,9324808613,Hyderabad,Telangana,2023-09-08,Organic Search
+71,Priya,Singh,priya.singh71@example.com,9748467737,Hyderabad,Telangana,2023-09-09,Instagram
+72,Vikas,Siddiqui,vikas.siddiqui72@example.com,9214658404,Ahmedabad,Gujarat,2023-09-10,Facebook
+73,Divya,Joshi,divya.joshi73@example.com,9727875588,Bengaluru,Karnataka,2023-09-11,Google Ads
+74,Simran,Reddy,simran.reddy74@example.com,9396360576,Jaipur,Rajasthan,2023-09-12,Email
+75,Isha,Khan,isha.khan75@example.com,9289517187,Mumbai,Maharashtra,2023-09-13,Email
+76,Sai,Das,sai.das76@example.com,9217459615,Jaipur,Rajasthan,2023-09-14,Email
+77,Nisha,Pandey,nisha.pandey77@example.com,9780913431,Delhi,Delhi,2023-09-15,Organic Search
+78,Meera,Singh,meera.singh78@example.com,9400504556,Mumbai,Maharashtra,2023-09-16,Instagram
+79,Pooja,Das,pooja.das79@example.com,9222196937,Bengaluru,Karnataka,2023-09-17,Instagram
+80,Imran,Chauhan,imran.chauhan80@example.com,9407482175,Hyderabad,Telangana,2023-09-18,Facebook
+81,Ayesha,Das,ayesha.das81@example.com,9436713695,Chennai,Tamil Nadu,2023-09-19,Facebook
+82,Sana,Mehta,sana.mehta82@example.com,9640909743,Jhansi,Uttar Pradesh,2023-09-20,Facebook
+83,Imran,Siddiqui,imran.siddiqui83@example.com,9210470952,Bengaluru,Karnataka,2023-09-21,Facebook
+84,Rahul,Das,rahul.das84@example.com,9858842474,Kanpur,Uttar Pradesh,2023-09-22,Facebook
+85,Isha,Singh,isha.singh85@example.com,9236851604,Mumbai,Maharashtra,2023-09-23,Organic Search
+86,Priya,Nair,priya.nair86@example.com,9496513709,Hyderabad,Telangana,2023-09-24,Facebook
+87,Simran,Kapoor,simran.kapoor87@example.com,9746120047,Gwalior,Madhya Pradesh,2023-09-25,Organic Search
+88,Imran,Pandey,imran.pandey88@example.com,9586926179,Kanpur,Uttar Pradesh,2023-09-26,Facebook
+89,Vivaan,Nair,vivaan.nair89@example.com,9351585064,Gwalior,Madhya Pradesh,2023-09-27,Organic Search
+90,Nisha,Chauhan,nisha.chauhan90@example.com,9900532931,Lucknow,Uttar Pradesh,2023-09-28,Referral
+91,Karan,Joshi,karan.joshi91@example.com,9352904228,Gwalior,Madhya Pradesh,2023-09-29,Instagram
+92,Arjun,Sharma,arjun.sharma92@example.com,,Kanpur,Uttar Pradesh,2023-09-30,Instagram
+93,Kavya,Reddy,kavya.reddy93@example.com,9026811775,Jhansi,Uttar Pradesh,2023-10-01,Referral
+94,Arjun,Chauhan,arjun.chauhan94@example.com,9908470076,Pune,Maharashtra,2023-10-02,Email
+95,Arjun,Mishra,arjun.mishra95@example.com,9115921249,Chennai,Tamil Nadu,2023-10-03,Referral
+96,Sneha,Reddy,sneha.reddy96@example.com,9847896118,Delhi,Delhi,2023-10-04,Instagram
+97,Neha,Chauhan,neha.chauhan97@example.com,9576615654,Ahmedabad,Gujarat,2023-10-05,Instagram
+98,Zoya,Mishra,zoya.mishra98@example.com,,Lucknow,Uttar Pradesh,2023-10-06,Organic Search
+99,Neha,Singh,neha.singh99@example.com,9280988516,Chennai,Tamil Nadu,2023-10-07,Email
+100,Meera,Das,meera.das100@example.com,9049451983,Jaipur,Rajasthan,2023-10-08,Email
+101,Anjali,Yadav,anjali.yadav101@example.com,9851493689,Jaipur,Rajasthan,2023-10-09,Email
+102,Ayesha,Pandey,ayesha.pandey102@example.com,9402445502,Jhansi,Uttar Pradesh,2023-10-10,Referral
+103,Zoya,Iyer,zoya.iyer103@example.com,9018366752,Lucknow,Uttar Pradesh,2023-10-11,Facebook
+104,Fatima,Reddy,fatima.reddy104@example.com,9910229014,Kolkata,West Bengal,2023-10-12,Email
+105,Neha,Mishra,neha.mishra105@example.com,9438156149,Bengaluru,Karnataka,2023-10-13,Referral
+106,Zoya,Mehta,zoya.mehta106@example.com,9900343244,Jhansi,Uttar Pradesh,2023-10-14,Organic Search
+107,Aarav,Mishra,aarav.mishra107@example.com,9268388516,Chennai,Tamil Nadu,2023-10-15,Email
+108,Vivaan,Das,vivaan.das108@example.com,9159696641,Jhansi,Uttar Pradesh,2023-10-16,Organic Search
+109,Rahul,Ansari,rahul.ansari109@example.com,9751613696,Kolkata,West Bengal,2023-10-17,Organic Search
+110,Vikas,Mehta,vikas.mehta110@example.com,9521818835,Chennai,Tamil Nadu,2023-10-18,Email
+111,Divya,Khan,divya.khan111@example.com,9432921277,Gwalior,Madhya Pradesh,2023-10-19,Referral
+112,Meera,Joshi,meera.joshi112@example.com,9995527177,Mumbai,Maharashtra,2023-10-20,Facebook
+113,Isha,Patel,isha.patel113@example.com,,Bengaluru,Karnataka,2023-10-21,Organic Search
+114,Faizan,Chauhan,faizan.chauhan114@example.com,,Mumbai,Maharashtra,2023-10-22,Facebook
+115,Aditya,Gupta,aditya.gupta115@example.com,9679807935,Bengaluru,Karnataka,2023-10-23,Google Ads
+116,Pooja,Khan,pooja.khan116@example.com,9518203778,Jhansi,Uttar Pradesh,2023-10-24,Referral
+117,Rohan,Nair,rohan.nair117@example.com,9665905151,Indore,Madhya Pradesh,2023-10-25,Email
+118,Vikas,Mehta,vikas.mehta118@example.com,9925192546,Bhopal,Madhya Pradesh,2023-10-26,Referral
+119,Sana,Gupta,sana.gupta119@example.com,9528168505,Bhopal,Madhya Pradesh,2023-10-27,Instagram
+120,Karan,Reddy,karan.reddy120@example.com,9322141888,Kolkata,West Bengal,2023-10-28,Email
+121,Rahul,Kapoor,rahul.kapoor121@example.com,9222927065,Kanpur,Uttar Pradesh,2023-10-29,Email
+122,Imran,Chauhan,imran.chauhan122@example.com,9738347359,Bengaluru,Karnataka,2023-10-30,Google Ads
+123,Meera,Mehta,meera.mehta123@example.com,9862392407,Kolkata,West Bengal,2023-10-31,Referral
+124,Simran,Singh,simran.singh124@example.com,9141247826,Chennai,Tamil Nadu,2023-11-01,Instagram
+125,Divya,Chauhan,divya.chauhan125@example.com,9060685361,Ahmedabad,Gujarat,2023-11-02,Instagram
+126,Aarav,Reddy,aarav.reddy126@example.com,,Ahmedabad,Gujarat,2023-11-03,Email
+127,Rahul,Khan,rahul.khan127@example.com,,Kanpur,Uttar Pradesh,2023-11-04,Google Ads
+128,Sana,Khan,sana.khan128@example.com,9790104328,Kolkata,West Bengal,2023-11-05,Referral
+129,Pooja,Das,pooja.das129@example.com,9341036971,Lucknow,Uttar Pradesh,2023-11-06,Google Ads
+130,Riya,Pandey,riya.pandey130@example.com,9932460953,Jhansi,Uttar Pradesh,2023-11-07,Google Ads
+131,Rohan,Gupta,rohan.gupta131@example.com,9188888067,Pune,Maharashtra,2023-11-08,Email
+132,Vikas,Nair,vikas.nair132@example.com,9515319520,Bhopal,Madhya Pradesh,2023-11-09,Referral
+133,Rahul,Ansari,rahul.ansari133@example.com,9772217043,Jaipur,Rajasthan,2023-11-10,Instagram
+134,Tanvi,Verma,tanvi.verma134@example.com,9868740345,Indore,Madhya Pradesh,2023-11-11,Organic Search
+135,Nisha,Reddy,nisha.reddy135@example.com,9566765277,Bhopal,Madhya Pradesh,2023-11-12,Referral
+136,Azan,Gupta,azan.gupta136@example.com,9692845115,Chennai,Tamil Nadu,2023-11-13,Facebook
+137,Faizan,Chauhan,faizan.chauhan137@example.com,9275705964,Bengaluru,Karnataka,2023-11-14,Organic Search
+138,Aditya,Iyer,aditya.iyer138@example.com,9202970213,Indore,Madhya Pradesh,2023-11-15,Email
+139,Amit,Nair,amit.nair139@example.com,9092755719,Delhi,Delhi,2023-11-16,Referral
+140,Amit,Iyer,amit.iyer140@example.com,9310278681,Indore,Madhya Pradesh,2023-11-17,Facebook
+141,Sana,Chauhan,sana.chauhan141@example.com,9473121727,Gwalior,Madhya Pradesh,2023-11-18,Email
+142,Nisha,Reddy,nisha.reddy142@example.com,9188442258,Hyderabad,Telangana,2023-11-19,Organic Search
+143,Karan,Khan,karan.khan143@example.com,9058957829,Gwalior,Madhya Pradesh,2023-11-20,Organic Search
+144,Faizan,Iyer,faizan.iyer144@example.com,9866912517,Chennai,Tamil Nadu,2023-11-21,Email
+145,Pooja,Nair,pooja.nair145@example.com,9892268018,Kanpur,Uttar Pradesh,2023-11-22,Facebook
+146,Rohan,Ansari,rohan.ansari146@example.com,9358414384,Indore,Madhya Pradesh,2023-11-23,Email
+147,Faizan,Kapoor,faizan.kapoor147@example.com,,Pune,Maharashtra,2023-11-24,Instagram
+148,Kavya,Joshi,kavya.joshi148@example.com,9995900109,Kanpur,Uttar Pradesh,2023-11-25,Email
+149,Karan,Joshi,karan.joshi149@example.com,9078447364,Delhi,Delhi,2023-11-26,Organic Search
+150,Sana,Verma,sana.verma150@example.com,9773592555,Kanpur,Uttar Pradesh,2023-11-27,Instagram
+151,Meera,Nair,meera.nair151@example.com,9537147321,Pune,Maharashtra,2023-11-28,Facebook
+152,Vikas,Kapoor,vikas.kapoor152@example.com,9259532787,Delhi,Delhi,2023-11-29,Facebook
+153,Anjali,Sharma,anjali.sharma153@example.com,9873395004,Lucknow,Uttar Pradesh,2023-11-30,Referral
+154,Tanvi,Mishra,tanvi.mishra154@example.com,9162456506,Bhopal,Madhya Pradesh,2023-12-01,Referral
+155,Sneha,Siddiqui,sneha.siddiqui155@example.com,9168784991,Indore,Madhya Pradesh,2023-12-02,Organic Search
+156,Vikas,Nair,vikas.nair156@example.com,9852398680,Kolkata,West Bengal,2023-12-03,Organic Search
+157,Sai,Reddy,sai.reddy157@example.com,9729825952,Kolkata,West Bengal,2023-12-04,Referral
+158,Fatima,Mehta,fatima.mehta158@example.com,9887947055,Bengaluru,Karnataka,2023-12-05,Organic Search
+159,Neha,Joshi,neha.joshi159@example.com,9097499309,Bhopal,Madhya Pradesh,2023-12-06,Instagram
+160,Pooja,Kapoor,pooja.kapoor160@example.com,9230913075,Kolkata,West Bengal,2023-12-07,Instagram
+161,Neha,Siddiqui,neha.siddiqui161@example.com,9970283857,Delhi,Delhi,2023-12-08,Google Ads
+162,Rahul,Ansari,rahul.ansari162@example.com,9585497334,Mumbai,Maharashtra,2023-12-09,Facebook
+163,Imran,Mehta,imran.mehta163@example.com,9375758441,Kolkata,West Bengal,2023-12-10,Email
+164,Sneha,Iyer,sneha.iyer164@example.com,9524041574,Ahmedabad,Gujarat,2023-12-11,Google Ads
+165,Karan,Siddiqui,karan.siddiqui165@example.com,9842199330,Jaipur,Rajasthan,2023-12-12,Referral
+166,Imran,Yadav,imran.yadav166@example.com,9571208267,Jhansi,Uttar Pradesh,2023-12-13,Email
+167,Karan,Mehta,karan.mehta167@example.com,9019380262,Indore,Madhya Pradesh,2023-12-14,Google Ads
+168,Isha,Mishra,isha.mishra168@example.com,9400499154,Kanpur,Uttar Pradesh,2023-12-15,Email
+169,Sneha,Tiwari,sneha.tiwari169@example.com,9287431527,Mumbai,Maharashtra,2023-12-16,Facebook
+170,Sana,Ansari,sana.ansari170@example.com,9493296685,Jhansi,Uttar Pradesh,2023-12-17,Google Ads
+171,Zoya,Singh,zoya.singh171@example.com,9753046374,Kanpur,Uttar Pradesh,2023-12-18,Facebook
+172,Kavya,Joshi,kavya.joshi172@example.com,9530174268,Jhansi,Uttar Pradesh,2023-12-19,Facebook
+173,Sana,Singh,sana.singh173@example.com,9459332727,Hyderabad,Telangana,2023-12-20,Referral
+174,Amit,Das,amit.das174@example.com,9783391878,Chennai,Tamil Nadu,2023-12-21,Facebook
+175,Aditya,Joshi,aditya.joshi175@example.com,,Lucknow,Uttar Pradesh,2023-12-22,Referral
+176,Karan,Joshi,karan.joshi176@example.com,9587139718,Pune,Maharashtra,2023-12-23,Organic Search
+177,Priya,Khan,priya.khan177@example.com,9908740640,Pune,Maharashtra,2023-12-24,Instagram
+178,Kavya,Gupta,kavya.gupta178@example.com,9180170462,Jhansi,Uttar Pradesh,2023-12-25,Instagram
+179,Meera,Das,meera.das179@example.com,9676618251,Indore,Madhya Pradesh,2023-12-26,Referral
+180,Vikas,Tiwari,vikas.tiwari180@example.com,9300478686,Kanpur,Uttar Pradesh,2023-12-27,Instagram
+181,Imran,Chauhan,imran.chauhan181@example.com,9310690331,Indore,Madhya Pradesh,2023-12-28,Referral
+182,Vivaan,Chauhan,vivaan.chauhan182@example.com,9030673830,Bengaluru,Karnataka,2023-12-29,Referral
+183,Faizan,Yadav,faizan.yadav183@example.com,9959953428,Jaipur,Rajasthan,2023-12-30,Google Ads
+184,Faizan,Patel,faizan.patel184@example.com,9926870568,Jhansi,Uttar Pradesh,2023-12-31,Email
+185,Neha,Das,neha.das185@example.com,9287334270,Kanpur,Uttar Pradesh,2024-01-01,Google Ads
+186,Neha,Pandey,neha.pandey186@example.com,9343517518,Pune,Maharashtra,2024-01-02,Instagram
+187,Vivaan,Patel,vivaan.patel187@example.com,9901398373,Delhi,Delhi,2024-01-03,Facebook
+188,Simran,Sharma,simran.sharma188@example.com,9173936385,Gwalior,Madhya Pradesh,2024-01-04,Facebook
+189,Vikas,Chauhan,vikas.chauhan189@example.com,9445877175,Pune,Maharashtra,2024-01-05,Facebook
+190,Rahul,Das,rahul.das190@example.com,9320489964,Jhansi,Uttar Pradesh,2024-01-06,Instagram
+191,Rahul,Yadav,rahul.yadav191@example.com,9378547772,Delhi,Delhi,2024-01-07,Facebook
+192,Rohan,Khan,rohan.khan192@example.com,9280801006,Chennai,Tamil Nadu,2024-01-08,Email
+193,Imran,Gupta,imran.gupta193@example.com,9387509977,Chennai,Tamil Nadu,2024-01-09,Organic Search
+194,Sneha,Pandey,sneha.pandey194@example.com,,Delhi,Delhi,2024-01-10,Email
+195,Azan,Pandey,azan.pandey195@example.com,,Bhopal,Madhya Pradesh,2024-01-11,Email
+196,Zoya,Das,zoya.das196@example.com,9211823398,Kolkata,West Bengal,2024-01-12,Facebook
+197,Azan,Iyer,azan.iyer197@example.com,9679334101,Lucknow,Uttar Pradesh,2024-01-13,Google Ads
+198,Vikas,Pandey,vikas.pandey198@example.com,,Mumbai,Maharashtra,2024-01-14,Email
+199,Rohan,Gupta,rohan.gupta199@example.com,9591803397,Mumbai,Maharashtra,2024-01-15,Organic Search
+200,Simran,Gupta,simran.gupta200@example.com,9890250392,Hyderabad,Telangana,2024-01-16,Email

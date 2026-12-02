@@ -1,0 +1,40 @@
+product_id,product_name,category,brand,unit_price,cost_price,stock_quantity
+101,Wireless Earbuds,Electronics,SoundWave,1999,1458.98,39
+102,Bluetooth Speaker,Electronics,SoundWave,2499,1458.91,288
+103,Smart Watch,Electronics,FitPulse,3999,2268.76,199
+104,Power Bank 20000mAh,Electronics,ChargeMax,1599,1102.62,276
+105,USB-C Cable,Electronics,ChargeMax,399,236.56,71
+106,Webcam HD,Electronics,VisionTech,1799,1297.69,40
+107,Mechanical Keyboard,Electronics,KeyCraft,3299,2112.09,177
+108,Cotton T-Shirt,Fashion,UrbanThread,599,308.51,223
+109,Slim Fit Jeans,Fashion,UrbanThread,1499,846.94,38
+110,Running Shoes,Fashion,StrideX,2999,1785.5,203
+111,Leather Wallet,Fashion,Hidesign Co,899,693.4,167
+112,Hoodie,Fashion,UrbanThread,1799,914.42,139
+113,Sunglasses,Fashion,ShadeLab,1299,934.49,230
+114,Formal Shirt,Fashion,Classico,1199,764.21,182
+115,Non-stick Pan,Home & Kitchen,CookEase,1099,719.68,192
+116,Mixer Grinder,Home & Kitchen,CookEase,3499,2172.59,299
+117,Water Bottle 1L,Home & Kitchen,HydroMate,449,307.56,43
+118,Bedsheet Set,Home & Kitchen,DreamNest,1399,1001.97,151
+119,LED Desk Lamp,Home & Kitchen,Lumo,999,722.73,37
+120,Air Fryer,Home & Kitchen,CookEase,5499,2875.82,78
+121,Storage Containers,Home & Kitchen,KeepFresh,799,484.51,78
+122,SQL Made Simple,Books,Tech Press,499,352.84,162
+123,Data Analytics Handbook,Books,Tech Press,799,480.2,46
+124,Digital Marketing Basics,Books,Growth House,649,325.44,157
+125,Python for Beginners,Books,Tech Press,599,374.09,138
+126,Indian History Essentials,Books,Heritage Books,549,290.22,44
+127,English Grammar Guide,Books,Heritage Books,349,192.81,229
+128,Face Wash,Beauty,GlowUp,249,163.33,262
+129,Sunscreen SPF 50,Beauty,GlowUp,449,275.8,13
+130,Hair Oil,Beauty,NaturaRoots,299,157,283
+131,Perfume 100ml,Beauty,Aromé,1299,683.35,166
+132,Moisturizer,Beauty,GlowUp,549,407.27,6
+133,Lip Balm,Beauty,NaturaRoots,149,86.68,198
+134,Yoga Mat,Sports,FlexFit,799,573.82,286
+135,Dumbbell Set 10kg,Sports,IronCore,1999,1506.16,124
+136,Cricket Bat,Sports,StrikeZone,2499,1649.71,86
+137,Football,Sports,StrikeZone,699,483.63,86
+138,Skipping Rope,Sports,FlexFit,249,134.18,154
+139,Badminton Racket,Sports,SmashPro,1199,689.61,74

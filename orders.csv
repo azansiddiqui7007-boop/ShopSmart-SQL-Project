@@ -1,0 +1,1001 @@
+order_id,customer_id,order_date,order_status,payment_method,campaign_id
+5001,18,2025-11-20,Delivered,Debit Card,
+5002,79,2025-11-21,Delivered,UPI,
+5003,51,2025-11-22,Delivered,Debit Card,
+5004,184,2025-11-23,Delivered,Cash on Delivery,
+5005,139,2025-11-24,Delivered,UPI,
+5006,14,2025-11-25,Delivered,Debit Card,
+5007,148,2025-11-26,Delivered,Debit Card,
+5008,48,2025-11-27,Delivered,Debit Card,3
+5009,7,2025-11-28,Delivered,UPI,
+5010,64,2025-11-29,Delivered,Debit Card,
+5011,105,2025-11-30,Delivered,Credit Card,
+5012,90,2025-12-01,Delivered,Cash on Delivery,
+5013,170,2025-12-02,Delivered,Cash on Delivery,6
+5014,109,2025-12-03,Delivered,UPI,12
+5015,146,2025-12-04,Delivered,Credit Card,12
+5016,17,2025-12-05,Delivered,Net Banking,
+5017,10,2025-12-06,Delivered,Credit Card,12
+5018,66,2025-12-07,Delivered,Credit Card,8
+5019,128,2025-12-08,Delivered,Cash on Delivery,
+5020,54,2025-12-09,Cancelled,UPI,
+5021,195,2025-12-10,Delivered,Debit Card,
+5022,85,2025-12-11,Delivered,UPI,8
+5023,140,2025-12-12,Returned,UPI,
+5024,142,2025-12-13,Delivered,UPI,
+5025,130,2025-12-14,Delivered,Net Banking,
+5026,76,2025-12-15,Delivered,Net Banking,
+5027,71,2025-12-16,Delivered,UPI,
+5028,71,2025-12-17,Delivered,Credit Card,10
+5029,114,2025-12-18,Delivered,UPI,6
+5030,95,2025-12-19,Delivered,Cash on Delivery,
+5031,148,2025-12-20,Delivered,Cash on Delivery,
+5032,180,2025-12-21,Returned,Net Banking,12
+5033,146,2025-12-22,Delivered,Debit Card,
+5034,111,2025-12-23,Returned,Debit Card,
+5035,185,2025-12-24,Delivered,UPI,11
+5036,87,2025-12-25,Delivered,Net Banking,5
+5037,7,2025-12-26,Delivered,Credit Card,
+5038,132,2025-12-27,Delivered,UPI,10
+5039,143,2025-12-28,Returned,UPI,
+5040,156,2025-12-29,Delivered,Credit Card,
+5041,69,2025-12-30,Delivered,Debit Card,
+5042,86,2025-12-31,Delivered,Debit Card,
+5043,158,2026-01-01,Shipped,UPI,
+5044,89,2026-01-02,Delivered,UPI,
+5045,46,2026-01-03,Delivered,Credit Card,3
+5046,147,2026-01-04,Delivered,Credit Card,
+5047,139,2026-01-05,Delivered,UPI,
+5048,94,2026-01-06,Cancelled,Cash on Delivery,12
+5049,35,2026-01-07,Delivered,UPI,
+5050,121,2026-01-08,Delivered,UPI,10
+5051,114,2026-01-09,Shipped,UPI,
+5052,116,2026-01-10,Delivered,UPI,9
+5053,183,2026-01-11,Delivered,UPI,
+5054,105,2026-01-12,Delivered,UPI,
+5055,172,2026-01-13,Delivered,UPI,
+5056,20,2026-01-14,Cancelled,Credit Card,
+5057,184,2026-01-15,Delivered,Cash on Delivery,3
+5058,30,2026-01-16,Delivered,Credit Card,
+5059,52,2026-01-17,Delivered,UPI,
+5060,56,2026-01-18,Delivered,Cash on Delivery,
+5061,69,2026-01-19,Cancelled,UPI,
+5062,80,2026-01-20,Delivered,Cash on Delivery,
+5063,156,2026-01-21,Delivered,Cash on Delivery,
+5064,62,2026-01-22,Delivered,Cash on Delivery,
+5065,113,2026-01-23,Delivered,Credit Card,12
+5066,7,2026-01-24,Delivered,UPI,
+5067,180,2026-01-25,Delivered,Credit Card,
+5068,5,2026-01-26,Cancelled,UPI,
+5069,61,2026-01-27,Shipped,UPI,
+5070,127,2026-01-28,Delivered,Credit Card,
+5071,130,2026-01-29,Delivered,UPI,
+5072,170,2026-01-30,Delivered,UPI,
+5073,97,2026-01-31,Delivered,Credit Card,
+5074,7,2026-02-01,Delivered,UPI,
+5075,91,2026-02-02,Delivered,UPI,
+5076,193,2026-02-03,Delivered,Cash on Delivery,
+5077,101,2026-02-04,Delivered,Cash on Delivery,10
+5078,89,2026-02-05,Delivered,Credit Card,
+5079,87,2026-02-06,Delivered,Debit Card,3
+5080,98,2026-02-07,Delivered,Credit Card,
+5081,52,2026-02-08,Delivered,Cash on Delivery,
+5082,147,2026-02-09,Delivered,Cash on Delivery,11
+5083,179,2026-02-10,Delivered,Net Banking,
+5084,14,2026-02-11,Delivered,UPI,
+5085,79,2026-02-12,Delivered,Debit Card,
+5086,30,2026-02-13,Delivered,UPI,
+5087,20,2026-02-14,Delivered,Debit Card,
+5088,19,2026-02-15,Delivered,UPI,
+5089,145,2026-02-16,Shipped,Credit Card,
+5090,148,2026-02-17,Delivered,UPI,
+5091,38,2026-02-18,Delivered,UPI,12
+5092,109,2026-02-19,Delivered,UPI,12
+5093,155,2026-02-20,Delivered,UPI,
+5094,15,2026-02-21,Delivered,Cash on Delivery,
+5095,181,2026-02-22,Cancelled,Debit Card,
+5096,69,2026-02-23,Delivered,Credit Card,
+5097,31,2026-02-24,Delivered,Debit Card,
+5098,73,2026-02-25,Delivered,Credit Card,5
+5099,57,2026-02-26,Delivered,UPI,3
+5100,114,2026-02-27,Delivered,Credit Card,11
+5101,108,2026-02-28,Delivered,UPI,4
+5102,185,2026-03-01,Delivered,Net Banking,
+5103,119,2026-03-02,Returned,UPI,
+5104,65,2026-03-03,Delivered,Net Banking,
+5105,113,2026-03-04,Delivered,UPI,
+5106,186,2026-03-05,Cancelled,UPI,12
+5107,38,2026-03-06,Cancelled,UPI,10
+5108,62,2026-03-07,Delivered,Credit Card,12
+5109,102,2026-03-08,Cancelled,Debit Card,
+5110,36,2026-03-09,Delivered,Credit Card,
+5111,170,2026-03-10,Cancelled,Credit Card,
+5112,191,2026-03-11,Delivered,Credit Card,
+5113,154,2026-03-12,Delivered,UPI,9
+5114,80,2026-03-13,Delivered,Cash on Delivery,
+5115,142,2026-03-14,Cancelled,Debit Card,
+5116,159,2026-03-15,Delivered,Debit Card,
+5117,194,2026-03-16,Delivered,Net Banking,
+5118,173,2026-03-17,Delivered,Credit Card,11
+5119,167,2026-03-18,Delivered,UPI,
+5120,145,2026-03-19,Delivered,Credit Card,
+5121,110,2026-03-20,Cancelled,Cash on Delivery,
+5122,57,2026-03-21,Delivered,Debit Card,
+5123,113,2026-03-22,Delivered,UPI,9
+5124,186,2026-03-23,Delivered,Credit Card,
+5125,199,2026-03-24,Delivered,Net Banking,12
+5126,172,2026-03-25,Delivered,Debit Card,12
+5127,125,2026-03-26,Delivered,Credit Card,
+5128,156,2026-03-27,Delivered,Cash on Delivery,
+5129,111,2026-03-28,Delivered,Debit Card,12
+5130,30,2026-03-29,Delivered,UPI,
+5131,34,2026-03-30,Delivered,Cash on Delivery,
+5132,161,2026-03-31,Delivered,Credit Card,
+5133,7,2026-04-01,Shipped,Credit Card,
+5134,97,2026-04-02,Returned,Debit Card,
+5135,169,2026-04-03,Delivered,UPI,11
+5136,46,2026-04-04,Delivered,Credit Card,
+5137,68,2026-04-05,Cancelled,Credit Card,11
+5138,175,2026-04-06,Delivered,Credit Card,
+5139,144,2026-04-07,Delivered,Net Banking,9
+5140,198,2026-04-08,Delivered,Credit Card,
+5141,48,2026-04-09,Shipped,UPI,2
+5142,51,2026-04-10,Returned,UPI,
+5143,144,2026-04-11,Delivered,UPI,
+5144,28,2026-04-12,Delivered,Credit Card,
+5145,51,2026-04-13,Delivered,Cash on Delivery,
+5146,170,2026-04-14,Delivered,Cash on Delivery,
+5147,22,2026-04-15,Delivered,UPI,3
+5148,14,2026-04-16,Delivered,UPI,1
+5149,134,2026-04-17,Delivered,Debit Card,
+5150,156,2026-04-18,Shipped,Debit Card,4
+5151,111,2026-04-19,Delivered,UPI,
+5152,173,2026-04-20,Delivered,UPI,11
+5153,149,2026-04-21,Delivered,Credit Card,
+5154,144,2026-04-22,Delivered,Credit Card,
+5155,155,2026-04-23,Delivered,UPI,
+5156,45,2026-04-24,Delivered,Debit Card,
+5157,188,2026-04-25,Returned,Cash on Delivery,
+5158,189,2026-04-26,Cancelled,UPI,
+5159,123,2026-04-27,Delivered,UPI,
+5160,194,2026-04-28,Delivered,UPI,
+5161,99,2026-04-29,Delivered,Cash on Delivery,
+5162,7,2026-04-30,Delivered,Credit Card,
+5163,35,2026-05-01,Shipped,UPI,
+5164,167,2026-05-02,Delivered,Net Banking,12
+5165,154,2026-05-03,Shipped,Credit Card,4
+5166,68,2026-05-04,Delivered,Cash on Delivery,
+5167,75,2026-05-05,Delivered,Debit Card,
+5168,141,2026-05-06,Delivered,UPI,
+5169,29,2026-05-07,Delivered,UPI,11
+5170,45,2026-05-08,Delivered,Cash on Delivery,
+5171,130,2026-05-09,Delivered,Debit Card,
+5172,195,2026-05-10,Delivered,UPI,
+5173,91,2026-05-11,Delivered,Credit Card,
+5174,130,2026-05-12,Delivered,UPI,12
+5175,38,2026-05-13,Delivered,Cash on Delivery,7
+5176,92,2026-05-14,Delivered,Credit Card,
+5177,110,2026-05-15,Delivered,UPI,
+5178,13,2026-05-16,Delivered,UPI,
+5179,127,2026-05-17,Shipped,UPI,12
+5180,56,2026-05-18,Delivered,UPI,
+5181,166,2026-05-19,Delivered,Cash on Delivery,
+5182,137,2026-05-20,Shipped,Debit Card,9
+5183,65,2026-05-21,Delivered,UPI,11
+5184,22,2026-05-22,Delivered,UPI,
+5185,19,2026-05-23,Delivered,UPI,11
+5186,6,2026-05-24,Delivered,Debit Card,
+5187,111,2026-05-25,Delivered,Debit Card,
+5188,66,2026-05-26,Delivered,UPI,
+5189,104,2026-05-27,Cancelled,UPI,10
+5190,160,2026-05-28,Delivered,Debit Card,6
+5191,30,2026-05-29,Delivered,UPI,
+5192,113,2026-05-30,Delivered,Cash on Delivery,
+5193,84,2026-05-31,Delivered,Credit Card,
+5194,61,2026-06-01,Delivered,Credit Card,
+5195,31,2026-06-02,Delivered,Credit Card,
+5196,97,2026-06-03,Delivered,Cash on Delivery,12
+5197,119,2026-06-04,Delivered,Debit Card,
+5198,15,2026-06-05,Delivered,UPI,
+5199,82,2026-06-06,Delivered,Debit Card,9
+5200,180,2026-06-07,Delivered,UPI,12
+5201,146,2026-06-08,Delivered,Net Banking,12
+5202,114,2026-06-09,Delivered,Cash on Delivery,
+5203,79,2026-06-10,Delivered,UPI,
+5204,179,2026-06-11,Returned,Cash on Delivery,
+5205,78,2026-06-12,Delivered,UPI,4
+5206,124,2026-06-13,Delivered,Net Banking,
+5207,46,2026-06-14,Delivered,UPI,
+5208,116,2026-06-15,Delivered,UPI,
+5209,61,2026-06-16,Delivered,Cash on Delivery,
+5210,69,2026-06-17,Delivered,UPI,11
+5211,83,2026-06-18,Delivered,UPI,7
+5212,73,2026-06-19,Delivered,UPI,
+5213,189,2026-06-20,Returned,Cash on Delivery,
+5214,177,2026-06-21,Delivered,Cash on Delivery,
+5215,191,2026-06-22,Returned,UPI,
+5216,87,2026-06-23,Delivered,Credit Card,
+5217,128,2026-06-24,Delivered,UPI,
+5218,66,2026-06-25,Delivered,Debit Card,9
+5219,94,2026-06-26,Delivered,Cash on Delivery,
+5220,75,2026-06-27,Delivered,UPI,
+5221,178,2026-06-28,Delivered,Cash on Delivery,
+5222,183,2026-06-29,Returned,Credit Card,
+5223,133,2026-06-30,Cancelled,Debit Card,
+5224,152,2026-07-01,Delivered,Debit Card,
+5225,62,2026-07-02,Delivered,Net Banking,10
+5226,116,2026-07-03,Delivered,UPI,12
+5227,195,2026-07-04,Delivered,UPI,
+5228,93,2026-07-05,Delivered,Cash on Delivery,11
+5229,184,2026-07-06,Shipped,UPI,4
+5230,28,2026-07-07,Delivered,UPI,
+5231,15,2026-07-08,Delivered,UPI,
+5232,113,2026-07-09,Shipped,Debit Card,
+5233,5,2026-07-10,Delivered,Cash on Delivery,
+5234,149,2026-07-11,Delivered,Credit Card,
+5235,88,2026-07-12,Delivered,UPI,
+5236,4,2026-07-13,Delivered,UPI,11
+5237,46,2026-07-14,Delivered,Credit Card,
+5238,80,2026-07-15,Cancelled,Credit Card,
+5239,78,2026-07-16,Returned,Credit Card,
+5240,57,2026-07-17,Delivered,UPI,10
+5241,188,2026-07-18,Returned,Cash on Delivery,
+5242,188,2026-07-19,Delivered,Credit Card,
+5243,161,2026-07-20,Delivered,Credit Card,11
+5244,116,2026-07-21,Delivered,Net Banking,9
+5245,134,2026-07-22,Delivered,Net Banking,
+5246,14,2026-07-23,Returned,Net Banking,
+5247,18,2026-07-24,Delivered,UPI,
+5248,177,2026-07-25,Delivered,Debit Card,
+5249,92,2026-07-26,Delivered,Net Banking,12
+5250,116,2026-07-27,Delivered,UPI,
+5251,196,2026-07-28,Delivered,Credit Card,
+5252,40,2026-07-29,Shipped,Credit Card,
+5253,174,2026-07-30,Delivered,Cash on Delivery,
+5254,134,2026-07-31,Delivered,UPI,
+5255,105,2026-08-01,Delivered,Credit Card,
+5256,158,2026-08-02,Delivered,Debit Card,
+5257,38,2026-08-03,Delivered,Cash on Delivery,
+5258,197,2026-08-04,Delivered,Debit Card,
+5259,30,2026-08-05,Cancelled,Debit Card,12
+5260,118,2026-08-06,Cancelled,UPI,11
+5261,73,2026-08-07,Shipped,Net Banking,10
+5262,191,2026-08-08,Delivered,Cash on Delivery,
+5263,78,2026-08-09,Returned,Debit Card,
+5264,97,2026-08-10,Delivered,UPI,11
+5265,73,2026-08-11,Returned,Cash on Delivery,
+5266,89,2026-08-12,Delivered,Credit Card,
+5267,65,2026-08-13,Delivered,Credit Card,
+5268,72,2026-08-14,Delivered,Net Banking,11
+5269,67,2026-08-15,Delivered,Net Banking,
+5270,120,2026-08-16,Delivered,Credit Card,3
+5271,30,2026-08-17,Delivered,UPI,
+5272,116,2026-08-18,Delivered,Net Banking,
+5273,149,2026-08-19,Shipped,UPI,
+5274,132,2026-08-20,Delivered,UPI,11
+5275,66,2026-08-21,Delivered,Debit Card,
+5276,47,2026-08-22,Shipped,Debit Card,
+5277,164,2026-08-23,Delivered,Cash on Delivery,11
+5278,175,2026-08-24,Delivered,Cash on Delivery,9
+5279,139,2026-08-25,Delivered,Credit Card,
+5280,170,2026-08-26,Cancelled,UPI,10
+5281,192,2026-08-27,Delivered,Debit Card,
+5282,114,2026-08-28,Shipped,Debit Card,12
+5283,164,2026-08-29,Delivered,Credit Card,
+5284,49,2026-08-30,Delivered,Cash on Delivery,4
+5285,70,2026-08-31,Delivered,Net Banking,
+5286,5,2026-09-01,Delivered,UPI,
+5287,67,2026-09-02,Delivered,Debit Card,
+5288,104,2026-09-03,Delivered,UPI,
+5289,15,2026-09-04,Delivered,Cash on Delivery,
+5290,121,2026-09-05,Delivered,Credit Card,
+5291,124,2026-09-06,Delivered,UPI,
+5292,195,2026-09-07,Delivered,Credit Card,
+5293,134,2026-09-08,Delivered,Credit Card,
+5294,58,2026-09-09,Delivered,Credit Card,
+5295,61,2026-09-10,Delivered,UPI,7
+5296,161,2026-09-11,Cancelled,UPI,8
+5297,163,2026-09-12,Delivered,Cash on Delivery,11
+5298,195,2026-09-13,Cancelled,Credit Card,
+5299,95,2026-09-14,Delivered,UPI,12
+5300,48,2026-09-15,Delivered,Credit Card,1
+5301,113,2026-09-16,Delivered,UPI,10
+5302,164,2026-09-17,Delivered,Credit Card,
+5303,48,2026-09-18,Delivered,Credit Card,3
+5304,79,2026-09-19,Delivered,UPI,
+5305,123,2026-09-20,Delivered,Credit Card,6
+5306,59,2026-09-21,Delivered,Credit Card,7
+5307,110,2026-09-22,Delivered,UPI,10
+5308,32,2026-09-23,Delivered,UPI,10
+5309,157,2026-09-24,Delivered,UPI,
+5310,48,2026-09-25,Delivered,UPI,12
+5311,84,2026-09-26,Delivered,Credit Card,12
+5312,191,2026-09-27,Delivered,Debit Card,
+5313,78,2026-09-28,Delivered,Net Banking,
+5314,35,2026-09-29,Delivered,UPI,
+5315,87,2026-09-30,Delivered,UPI,
+5316,149,2026-10-01,Delivered,Cash on Delivery,
+5317,181,2026-10-02,Delivered,UPI,
+5318,81,2026-10-03,Delivered,Credit Card,
+5319,93,2026-10-04,Delivered,Cash on Delivery,
+5320,49,2026-10-05,Delivered,Debit Card,
+5321,74,2026-10-06,Delivered,Credit Card,
+5322,106,2026-10-07,Delivered,Debit Card,
+5323,188,2026-10-08,Returned,Cash on Delivery,
+5324,84,2026-10-09,Delivered,UPI,
+5325,98,2026-10-10,Delivered,Cash on Delivery,
+5326,47,2026-10-11,Shipped,UPI,
+5327,99,2026-10-12,Delivered,UPI,
+5328,29,2026-10-13,Cancelled,Cash on Delivery,
+5329,158,2026-10-14,Delivered,UPI,
+5330,114,2026-10-15,Delivered,Cash on Delivery,
+5331,121,2026-10-16,Delivered,UPI,
+5332,118,2026-10-17,Delivered,UPI,
+5333,86,2026-10-18,Delivered,Credit Card,
+5334,30,2026-10-19,Delivered,Cash on Delivery,12
+5335,48,2026-10-20,Shipped,Credit Card,
+5336,189,2026-10-21,Delivered,Cash on Delivery,10
+5337,64,2026-10-22,Delivered,UPI,
+5338,196,2026-10-23,Delivered,Cash on Delivery,
+5339,159,2026-10-24,Delivered,UPI,10
+5340,114,2026-10-25,Delivered,Credit Card,8
+5341,140,2026-10-26,Delivered,UPI,
+5342,23,2026-10-27,Delivered,UPI,
+5343,192,2026-10-28,Delivered,Net Banking,
+5344,102,2026-10-29,Shipped,Cash on Delivery,
+5345,73,2026-10-30,Delivered,Cash on Delivery,
+5346,121,2026-10-31,Delivered,Cash on Delivery,
+5347,196,2026-11-01,Returned,Debit Card,
+5348,81,2026-11-02,Delivered,Debit Card,
+5349,164,2026-11-03,Delivered,Net Banking,12
+5350,179,2026-11-04,Delivered,UPI,11
+5351,30,2026-11-05,Delivered,Debit Card,
+5352,101,2026-11-06,Delivered,Credit Card,
+5353,152,2026-11-07,Delivered,UPI,
+5354,23,2026-11-08,Delivered,Credit Card,
+5355,89,2026-11-09,Delivered,UPI,9
+5356,194,2026-11-10,Returned,Debit Card,
+5357,154,2026-11-11,Delivered,Credit Card,
+5358,86,2026-11-12,Delivered,Cash on Delivery,
+5359,155,2026-11-13,Delivered,UPI,
+5360,163,2026-11-14,Delivered,Debit Card,
+5361,176,2026-11-15,Delivered,UPI,
+5362,70,2026-11-16,Shipped,Debit Card,12
+5363,150,2026-11-17,Delivered,Credit Card,10
+5364,11,2026-11-18,Delivered,UPI,11
+5365,35,2026-11-19,Delivered,Cash on Delivery,10
+5366,133,2026-11-20,Delivered,UPI,
+5367,70,2026-11-21,Delivered,Credit Card,
+5368,69,2026-11-22,Delivered,UPI,
+5369,58,2026-11-23,Cancelled,Cash on Delivery,
+5370,181,2026-11-24,Delivered,UPI,9
+5371,14,2026-11-25,Delivered,UPI,
+5372,43,2026-11-26,Delivered,Credit Card,12
+5373,177,2026-11-27,Delivered,Cash on Delivery,
+5374,196,2026-11-28,Delivered,Credit Card,
+5375,95,2026-11-29,Delivered,Debit Card,
+5376,13,2026-11-30,Cancelled,UPI,
+5377,163,2026-12-01,Delivered,UPI,11
+5378,175,2026-12-02,Returned,Credit Card,11
+5379,99,2026-12-03,Delivered,Credit Card,
+5380,97,2026-12-04,Delivered,Debit Card,
+5381,62,2026-12-05,Shipped,Cash on Delivery,
+5382,118,2026-12-06,Returned,Credit Card,
+5383,180,2026-12-07,Delivered,Credit Card,12
+5384,106,2026-12-08,Returned,Cash on Delivery,4
+5385,142,2026-12-09,Delivered,UPI,
+5386,19,2026-12-10,Delivered,Credit Card,
+5387,72,2026-12-11,Delivered,Debit Card,12
+5388,111,2026-12-12,Delivered,Credit Card,
+5389,20,2026-12-13,Cancelled,UPI,3
+5390,177,2026-12-14,Delivered,Net Banking,11
+5391,112,2026-12-15,Delivered,UPI,
+5392,169,2026-12-16,Delivered,UPI,
+5393,71,2026-12-17,Delivered,Cash on Delivery,
+5394,140,2026-12-18,Delivered,Credit Card,
+5395,150,2026-12-19,Delivered,UPI,
+5396,2,2026-12-20,Delivered,UPI,12
+5397,74,2026-12-21,Delivered,UPI,
+5398,143,2026-12-22,Returned,UPI,
+5399,30,2026-12-23,Delivered,UPI,
+5400,31,2026-12-24,Shipped,Credit Card,11
+5401,186,2026-12-25,Delivered,Cash on Delivery,11
+5402,124,2026-12-26,Cancelled,Credit Card,4
+5403,60,2026-12-27,Shipped,Debit Card,12
+5404,34,2026-12-28,Delivered,Credit Card,
+5405,48,2026-12-29,Delivered,Cash on Delivery,3
+5406,104,2026-12-30,Delivered,Credit Card,
+5407,181,2026-12-31,Delivered,Net Banking,
+5408,163,2027-01-01,Delivered,Credit Card,
+5409,5,2027-01-02,Delivered,Debit Card,
+5410,194,2027-01-03,Delivered,Credit Card,
+5411,5,2027-01-04,Delivered,UPI,
+5412,58,2027-01-05,Delivered,UPI,
+5413,163,2027-01-06,Delivered,Cash on Delivery,10
+5414,128,2027-01-07,Delivered,Credit Card,
+5415,152,2027-01-08,Delivered,Cash on Delivery,
+5416,139,2027-01-09,Delivered,Cash on Delivery,9
+5417,130,2027-01-10,Delivered,UPI,10
+5418,56,2027-01-11,Delivered,UPI,10
+5419,10,2027-01-12,Delivered,Net Banking,11
+5420,22,2027-01-13,Delivered,UPI,
+5421,31,2027-01-14,Delivered,Debit Card,
+5422,142,2027-01-15,Returned,Credit Card,
+5423,109,2027-01-16,Delivered,UPI,
+5424,177,2027-01-17,Delivered,Credit Card,
+5425,93,2027-01-18,Shipped,UPI,
+5426,157,2027-01-19,Delivered,Credit Card,6
+5427,192,2027-01-20,Returned,Cash on Delivery,
+5428,98,2027-01-21,Cancelled,UPI,
+5429,10,2027-01-22,Delivered,Credit Card,
+5430,97,2027-01-23,Shipped,UPI,
+5431,69,2027-01-24,Delivered,UPI,11
+5432,183,2027-01-25,Returned,UPI,10
+5433,188,2027-01-26,Delivered,UPI,
+5434,21,2027-01-27,Delivered,UPI,
+5435,126,2027-01-28,Cancelled,Debit Card,12
+5436,32,2027-01-29,Delivered,UPI,
+5437,123,2027-01-30,Delivered,UPI,4
+5438,140,2027-01-31,Returned,Cash on Delivery,
+5439,76,2027-02-01,Delivered,Cash on Delivery,12
+5440,5,2027-02-02,Delivered,UPI,
+5441,169,2027-02-03,Delivered,UPI,
+5442,81,2027-02-04,Shipped,Cash on Delivery,
+5443,111,2027-02-05,Delivered,Credit Card,
+5444,90,2027-02-06,Delivered,UPI,12
+5445,59,2027-02-07,Delivered,UPI,7
+5446,143,2027-02-08,Delivered,UPI,
+5447,154,2027-02-09,Shipped,UPI,
+5448,3,2027-02-10,Delivered,Net Banking,
+5449,153,2027-02-11,Delivered,Credit Card,12
+5450,189,2027-02-12,Delivered,UPI,
+5451,46,2027-02-13,Delivered,Debit Card,
+5452,74,2027-02-14,Delivered,UPI,9
+5453,46,2027-02-15,Delivered,Cash on Delivery,
+5454,78,2027-02-16,Delivered,Cash on Delivery,10
+5455,125,2027-02-17,Delivered,Credit Card,
+5456,67,2027-02-18,Delivered,Credit Card,
+5457,139,2027-02-19,Delivered,Net Banking,
+5458,56,2027-02-20,Delivered,UPI,
+5459,48,2027-02-21,Delivered,Credit Card,6
+5460,187,2027-02-22,Shipped,UPI,
+5461,179,2027-02-23,Delivered,Debit Card,10
+5462,70,2027-02-24,Cancelled,Credit Card,12
+5463,21,2027-02-25,Cancelled,Debit Card,
+5464,23,2027-02-26,Delivered,Cash on Delivery,
+5465,194,2027-02-27,Delivered,UPI,10
+5466,157,2027-02-28,Delivered,Cash on Delivery,
+5467,30,2027-03-01,Delivered,Credit Card,12
+5468,193,2027-03-02,Delivered,Credit Card,
+5469,81,2027-03-03,Delivered,Cash on Delivery,
+5470,66,2027-03-04,Delivered,Cash on Delivery,
+5471,85,2027-03-05,Shipped,UPI,
+5472,45,2027-03-06,Returned,UPI,
+5473,175,2027-03-07,Delivered,Credit Card,7
+5474,192,2027-03-08,Delivered,UPI,
+5475,123,2027-03-09,Cancelled,Debit Card,
+5476,166,2027-03-10,Delivered,Credit Card,12
+5477,192,2027-03-11,Shipped,Debit Card,
+5478,169,2027-03-12,Delivered,UPI,
+5479,172,2027-03-13,Cancelled,Net Banking,
+5480,23,2027-03-14,Returned,Cash on Delivery,6
+5481,147,2027-03-15,Delivered,Net Banking,
+5482,45,2027-03-16,Returned,Cash on Delivery,10
+5483,43,2027-03-17,Delivered,Net Banking,10
+5484,155,2027-03-18,Delivered,UPI,8
+5485,73,2027-03-19,Delivered,UPI,
+5486,22,2027-03-20,Delivered,Debit Card,
+5487,125,2027-03-21,Delivered,Cash on Delivery,
+5488,11,2027-03-22,Delivered,Credit Card,
+5489,170,2027-03-23,Delivered,Credit Card,2
+5490,161,2027-03-24,Delivered,UPI,
+5491,34,2027-03-25,Delivered,Net Banking,
+5492,13,2027-03-26,Returned,Credit Card,
+5493,22,2027-03-27,Delivered,UPI,
+5494,110,2027-03-28,Delivered,Debit Card,5
+5495,74,2027-03-29,Delivered,UPI,
+5496,31,2027-03-30,Delivered,Cash on Delivery,9
+5497,175,2027-03-31,Delivered,Credit Card,
+5498,102,2027-04-01,Delivered,Credit Card,
+5499,139,2027-04-02,Delivered,Credit Card,
+5500,30,2027-04-03,Delivered,UPI,
+5501,6,2027-04-04,Delivered,UPI,
+5502,80,2027-04-05,Shipped,Debit Card,11
+5503,150,2027-04-06,Delivered,Cash on Delivery,12
+5504,90,2027-04-07,Delivered,Debit Card,
+5505,186,2027-04-08,Delivered,Credit Card,
+5506,34,2027-04-09,Delivered,Credit Card,10
+5507,17,2027-04-10,Delivered,Cash on Delivery,12
+5508,188,2027-04-11,Delivered,Cash on Delivery,
+5509,179,2027-04-12,Delivered,Credit Card,
+5510,141,2027-04-13,Cancelled,Cash on Delivery,
+5511,169,2027-04-14,Cancelled,Cash on Delivery,
+5512,169,2027-04-15,Delivered,UPI,
+5513,181,2027-04-16,Delivered,UPI,
+5514,15,2027-04-17,Delivered,Cash on Delivery,
+5515,60,2027-04-18,Delivered,Net Banking,11
+5516,43,2027-04-19,Delivered,Debit Card,10
+5517,35,2027-04-20,Delivered,UPI,11
+5518,199,2027-04-21,Delivered,Cash on Delivery,
+5519,70,2027-04-22,Delivered,UPI,
+5520,181,2027-04-23,Delivered,UPI,
+5521,32,2027-04-24,Returned,Credit Card,10
+5522,163,2027-04-25,Delivered,UPI,
+5523,134,2027-04-26,Delivered,Cash on Delivery,
+5524,87,2027-04-27,Delivered,UPI,
+5525,56,2027-04-28,Returned,Credit Card,
+5526,11,2027-04-29,Shipped,Cash on Delivery,11
+5527,127,2027-04-30,Delivered,UPI,
+5528,152,2027-05-01,Delivered,Debit Card,
+5529,141,2027-05-02,Cancelled,UPI,1
+5530,112,2027-05-03,Delivered,UPI,
+5531,101,2027-05-04,Returned,Credit Card,
+5532,19,2027-05-05,Delivered,UPI,
+5533,63,2027-05-06,Delivered,UPI,12
+5534,189,2027-05-07,Delivered,Cash on Delivery,
+5535,195,2027-05-08,Delivered,UPI,
+5536,92,2027-05-09,Delivered,UPI,
+5537,4,2027-05-10,Delivered,Net Banking,
+5538,51,2027-05-11,Returned,Cash on Delivery,11
+5539,187,2027-05-12,Delivered,UPI,
+5540,68,2027-05-13,Delivered,UPI,
+5541,179,2027-05-14,Delivered,UPI,
+5542,5,2027-05-15,Delivered,Credit Card,
+5543,35,2027-05-16,Delivered,UPI,
+5544,167,2027-05-17,Delivered,UPI,
+5545,109,2027-05-18,Cancelled,Cash on Delivery,
+5546,156,2027-05-19,Delivered,Debit Card,
+5547,81,2027-05-20,Cancelled,Net Banking,11
+5548,152,2027-05-21,Delivered,UPI,
+5549,14,2027-05-22,Delivered,UPI,3
+5550,104,2027-05-23,Delivered,Credit Card,
+5551,80,2027-05-24,Delivered,Cash on Delivery,
+5552,49,2027-05-25,Delivered,Cash on Delivery,6
+5553,118,2027-05-26,Delivered,UPI,8
+5554,88,2027-05-27,Delivered,Credit Card,4
+5555,118,2027-05-28,Delivered,UPI,
+5556,197,2027-05-29,Delivered,UPI,
+5557,184,2027-05-30,Delivered,Net Banking,11
+5558,156,2027-05-31,Cancelled,UPI,
+5559,185,2027-06-01,Delivered,UPI,
+5560,85,2027-06-02,Delivered,Credit Card,
+5561,67,2027-06-03,Delivered,UPI,12
+5562,118,2027-06-04,Delivered,Cash on Delivery,
+5563,82,2027-06-05,Delivered,UPI,
+5564,35,2027-06-06,Cancelled,UPI,
+5565,15,2027-06-07,Delivered,Cash on Delivery,6
+5566,179,2027-06-08,Delivered,UPI,
+5567,14,2027-06-09,Delivered,UPI,
+5568,5,2027-06-10,Delivered,UPI,
+5569,185,2027-06-11,Delivered,Credit Card,11
+5570,140,2027-06-12,Delivered,Credit Card,
+5571,140,2027-06-13,Delivered,UPI,
+5572,85,2027-06-14,Delivered,Debit Card,
+5573,172,2027-06-15,Returned,Cash on Delivery,
+5574,187,2027-06-16,Delivered,Debit Card,4
+5575,173,2027-06-17,Delivered,UPI,
+5576,133,2027-06-18,Delivered,Cash on Delivery,4
+5577,179,2027-06-19,Delivered,UPI,
+5578,144,2027-06-20,Delivered,UPI,9
+5579,179,2027-06-21,Delivered,UPI,12
+5580,143,2027-06-22,Delivered,UPI,
+5581,132,2027-06-23,Delivered,Credit Card,
+5582,57,2027-06-24,Delivered,UPI,6
+5583,199,2027-06-25,Delivered,Net Banking,
+5584,69,2027-06-26,Delivered,Credit Card,
+5585,14,2027-06-27,Delivered,Credit Card,10
+5586,174,2027-06-28,Returned,Credit Card,12
+5587,174,2027-06-29,Returned,UPI,
+5588,20,2027-06-30,Cancelled,Cash on Delivery,
+5589,105,2027-07-01,Shipped,UPI,11
+5590,174,2027-07-02,Delivered,Debit Card,
+5591,193,2027-07-03,Shipped,Credit Card,
+5592,164,2027-07-04,Delivered,UPI,
+5593,14,2027-07-05,Delivered,Debit Card,
+5594,30,2027-07-06,Returned,UPI,
+5595,57,2027-07-07,Delivered,UPI,
+5596,51,2027-07-08,Delivered,Debit Card,
+5597,158,2027-07-09,Returned,UPI,
+5598,43,2027-07-10,Returned,UPI,10
+5599,166,2027-07-11,Delivered,UPI,
+5600,155,2027-07-12,Delivered,UPI,1
+5601,74,2027-07-13,Delivered,Cash on Delivery,
+5602,185,2027-07-14,Cancelled,Credit Card,
+5603,78,2027-07-15,Delivered,Cash on Delivery,7
+5604,101,2027-07-16,Delivered,Cash on Delivery,
+5605,102,2027-07-17,Delivered,Credit Card,
+5606,18,2027-07-18,Delivered,Net Banking,
+5607,20,2027-07-19,Delivered,Credit Card,
+5608,184,2027-07-20,Delivered,UPI,
+5609,32,2027-07-21,Delivered,Credit Card,12
+5610,102,2027-07-22,Returned,Cash on Delivery,
+5611,146,2027-07-23,Delivered,Debit Card,1
+5612,181,2027-07-24,Shipped,Cash on Delivery,
+5613,123,2027-07-25,Delivered,Debit Card,
+5614,68,2027-07-26,Shipped,UPI,
+5615,127,2027-07-27,Returned,Credit Card,
+5616,188,2027-07-28,Delivered,Debit Card,
+5617,127,2027-07-29,Delivered,Credit Card,
+5618,123,2027-07-30,Delivered,Net Banking,
+5619,123,2027-07-31,Delivered,Cash on Delivery,
+5620,167,2027-08-01,Shipped,Credit Card,
+5621,99,2027-08-02,Returned,Credit Card,
+5622,7,2027-08-03,Delivered,Debit Card,1
+5623,68,2027-08-04,Delivered,Credit Card,
+5624,77,2027-08-05,Delivered,Debit Card,9
+5625,130,2027-08-06,Delivered,UPI,
+5626,93,2027-08-07,Delivered,UPI,
+5627,133,2027-08-08,Delivered,Debit Card,12
+5628,65,2027-08-09,Delivered,UPI,
+5629,169,2027-08-10,Delivered,UPI,
+5630,52,2027-08-11,Delivered,UPI,
+5631,46,2027-08-12,Delivered,Credit Card,
+5632,40,2027-08-13,Cancelled,Debit Card,3
+5633,99,2027-08-14,Delivered,UPI,
+5634,69,2027-08-15,Delivered,UPI,
+5635,172,2027-08-16,Delivered,Net Banking,
+5636,99,2027-08-17,Returned,UPI,
+5637,105,2027-08-18,Delivered,Credit Card,
+5638,57,2027-08-19,Delivered,Credit Card,
+5639,58,2027-08-20,Delivered,UPI,
+5640,114,2027-08-21,Returned,UPI,
+5641,116,2027-08-22,Delivered,UPI,9
+5642,105,2027-08-23,Delivered,Net Banking,
+5643,133,2027-08-24,Delivered,UPI,
+5644,144,2027-08-25,Delivered,UPI,
+5645,166,2027-08-26,Delivered,Debit Card,9
+5646,48,2027-08-27,Shipped,UPI,1
+5647,84,2027-08-28,Delivered,UPI,
+5648,19,2027-08-29,Delivered,Credit Card,
+5649,181,2027-08-30,Returned,Net Banking,
+5650,173,2027-08-31,Delivered,Credit Card,
+5651,19,2027-09-01,Delivered,Net Banking,
+5652,163,2027-09-02,Delivered,Cash on Delivery,10
+5653,167,2027-09-03,Delivered,UPI,3
+5654,127,2027-09-04,Delivered,Debit Card,
+5655,147,2027-09-05,Delivered,Credit Card,10
+5656,194,2027-09-06,Delivered,Credit Card,
+5657,159,2027-09-07,Delivered,Cash on Delivery,
+5658,91,2027-09-08,Delivered,Cash on Delivery,11
+5659,167,2027-09-09,Shipped,UPI,2
+5660,147,2027-09-10,Returned,UPI,
+5661,128,2027-09-11,Delivered,Credit Card,
+5662,77,2027-09-12,Cancelled,UPI,6
+5663,15,2027-09-13,Delivered,Credit Card,
+5664,112,2027-09-14,Delivered,Debit Card,
+5665,185,2027-09-15,Delivered,UPI,
+5666,40,2027-09-16,Shipped,UPI,
+5667,197,2027-09-17,Cancelled,Debit Card,11
+5668,122,2027-09-18,Delivered,UPI,
+5669,36,2027-09-19,Shipped,Cash on Delivery,
+5670,192,2027-09-20,Delivered,Credit Card,
+5671,84,2027-09-21,Delivered,UPI,12
+5672,28,2027-09-22,Delivered,Credit Card,
+5673,95,2027-09-23,Delivered,UPI,
+5674,130,2027-09-24,Delivered,UPI,
+5675,144,2027-09-25,Delivered,Debit Card,10
+5676,175,2027-09-26,Delivered,UPI,
+5677,123,2027-09-27,Shipped,UPI,
+5678,85,2027-09-28,Delivered,Credit Card,10
+5679,197,2027-09-29,Delivered,Credit Card,7
+5680,58,2027-09-30,Delivered,UPI,
+5681,154,2027-10-01,Delivered,Debit Card,
+5682,73,2027-10-02,Shipped,UPI,10
+5683,87,2027-10-03,Delivered,Net Banking,
+5684,108,2027-10-04,Delivered,UPI,11
+5685,155,2027-10-05,Delivered,Credit Card,6
+5686,52,2027-10-06,Returned,UPI,
+5687,52,2027-10-07,Delivered,UPI,
+5688,84,2027-10-08,Returned,Debit Card,
+5689,177,2027-10-09,Shipped,UPI,11
+5690,29,2027-10-10,Cancelled,UPI,
+5691,140,2027-10-11,Delivered,UPI,
+5692,35,2027-10-12,Delivered,Credit Card,
+5693,197,2027-10-13,Delivered,UPI,
+5694,23,2027-10-14,Delivered,UPI,4
+5695,86,2027-10-15,Delivered,Credit Card,
+5696,159,2027-10-16,Returned,Debit Card,9
+5697,91,2027-10-17,Delivered,UPI,9
+5698,54,2027-10-18,Delivered,Cash on Delivery,
+5699,38,2027-10-19,Delivered,UPI,
+5700,21,2027-10-20,Delivered,UPI,
+5701,133,2027-10-21,Delivered,UPI,
+5702,179,2027-10-22,Delivered,Debit Card,
+5703,3,2027-10-23,Delivered,UPI,
+5704,46,2027-10-24,Delivered,Debit Card,3
+5705,152,2027-10-25,Returned,UPI,7
+5706,74,2027-10-26,Delivered,Debit Card,6
+5707,93,2027-10-27,Returned,Credit Card,
+5708,140,2027-10-28,Delivered,Net Banking,3
+5709,87,2027-10-29,Delivered,Cash on Delivery,
+5710,87,2027-10-30,Cancelled,UPI,10
+5711,114,2027-10-31,Returned,Net Banking,6
+5712,62,2027-11-01,Delivered,UPI,
+5713,99,2027-11-02,Delivered,UPI,
+5714,147,2027-11-03,Delivered,Cash on Delivery,11
+5715,63,2027-11-04,Delivered,UPI,
+5716,85,2027-11-05,Delivered,Debit Card,
+5717,93,2027-11-06,Delivered,UPI,12
+5718,194,2027-11-07,Delivered,Credit Card,8
+5719,189,2027-11-08,Delivered,UPI,
+5720,14,2027-11-09,Returned,Cash on Delivery,
+5721,95,2027-11-10,Delivered,Debit Card,
+5722,181,2027-11-11,Delivered,Credit Card,10
+5723,8,2027-11-12,Delivered,UPI,
+5724,32,2027-11-13,Returned,Net Banking,
+5725,139,2027-11-14,Delivered,Net Banking,4
+5726,66,2027-11-15,Delivered,UPI,
+5727,157,2027-11-16,Delivered,UPI,
+5728,34,2027-11-17,Delivered,UPI,
+5729,192,2027-11-18,Delivered,UPI,
+5730,186,2027-11-19,Delivered,UPI,11
+5731,155,2027-11-20,Cancelled,UPI,4
+5732,152,2027-11-21,Delivered,Debit Card,
+5733,145,2027-11-22,Delivered,Credit Card,10
+5734,192,2027-11-23,Delivered,UPI,
+5735,6,2027-11-24,Delivered,Cash on Delivery,
+5736,18,2027-11-25,Delivered,Credit Card,11
+5737,144,2027-11-26,Delivered,Debit Card,
+5738,85,2027-11-27,Delivered,Cash on Delivery,
+5739,56,2027-11-28,Delivered,UPI,
+5740,167,2027-11-29,Delivered,Credit Card,3
+5741,79,2027-11-30,Delivered,Debit Card,
+5742,118,2027-12-01,Delivered,Net Banking,10
+5743,21,2027-12-02,Cancelled,Credit Card,10
+5744,56,2027-12-03,Delivered,Net Banking,6
+5745,35,2027-12-04,Delivered,Credit Card,11
+5746,59,2027-12-05,Cancelled,UPI,11
+5747,187,2027-12-06,Returned,UPI,7
+5748,18,2027-12-07,Shipped,Net Banking,
+5749,47,2027-12-08,Delivered,Debit Card,
+5750,143,2027-12-09,Delivered,Credit Card,
+5751,196,2027-12-10,Delivered,UPI,11
+5752,69,2027-12-11,Delivered,Cash on Delivery,
+5753,177,2027-12-12,Delivered,Credit Card,
+5754,104,2027-12-13,Delivered,Debit Card,
+5755,81,2027-12-14,Delivered,Credit Card,11
+5756,98,2027-12-15,Shipped,Credit Card,
+5757,161,2027-12-16,Delivered,UPI,12
+5758,191,2027-12-17,Delivered,UPI,11
+5759,60,2027-12-18,Delivered,UPI,
+5760,69,2027-12-19,Cancelled,UPI,
+5761,52,2027-12-20,Cancelled,Debit Card,
+5762,59,2027-12-21,Delivered,Debit Card,7
+5763,170,2027-12-22,Delivered,Debit Card,
+5764,34,2027-12-23,Returned,Credit Card,
+5765,88,2027-12-24,Delivered,UPI,
+5766,141,2027-12-25,Delivered,Debit Card,
+5767,199,2027-12-26,Delivered,UPI,9
+5768,175,2027-12-27,Delivered,Debit Card,10
+5769,121,2027-12-28,Cancelled,UPI,
+5770,29,2027-12-29,Delivered,UPI,11
+5771,199,2027-12-30,Shipped,UPI,
+5772,19,2027-12-31,Delivered,Cash on Delivery,
+5773,104,2028-01-01,Cancelled,Cash on Delivery,
+5774,31,2028-01-02,Delivered,UPI,
+5775,139,2028-01-03,Delivered,Debit Card,
+5776,142,2028-01-04,Cancelled,Cash on Delivery,
+5777,124,2028-01-05,Delivered,Cash on Delivery,9
+5778,127,2028-01-06,Delivered,Credit Card,
+5779,127,2028-01-07,Shipped,UPI,12
+5780,59,2028-01-08,Delivered,Net Banking,
+5781,110,2028-01-09,Cancelled,Cash on Delivery,12
+5782,111,2028-01-10,Delivered,UPI,11
+5783,74,2028-01-11,Delivered,Credit Card,
+5784,187,2028-01-12,Delivered,UPI,
+5785,120,2028-01-13,Delivered,UPI,4
+5786,109,2028-01-14,Delivered,Cash on Delivery,
+5787,150,2028-01-15,Delivered,UPI,
+5788,64,2028-01-16,Delivered,Credit Card,
+5789,125,2028-01-17,Delivered,Cash on Delivery,
+5790,155,2028-01-18,Shipped,UPI,
+5791,180,2028-01-19,Delivered,Debit Card,
+5792,113,2028-01-20,Cancelled,Debit Card,
+5793,158,2028-01-21,Returned,UPI,11
+5794,162,2028-01-22,Delivered,UPI,
+5795,59,2028-01-23,Shipped,Cash on Delivery,
+5796,155,2028-01-24,Delivered,Debit Card,1
+5797,95,2028-01-25,Delivered,UPI,
+5798,110,2028-01-26,Delivered,Credit Card,
+5799,61,2028-01-27,Delivered,UPI,
+5800,146,2028-01-28,Delivered,Cash on Delivery,
+5801,20,2028-01-29,Delivered,Credit Card,
+5802,158,2028-01-30,Delivered,Cash on Delivery,11
+5803,130,2028-01-31,Delivered,Debit Card,
+5804,147,2028-02-01,Delivered,UPI,
+5805,32,2028-02-02,Delivered,Debit Card,
+5806,11,2028-02-03,Delivered,UPI,12
+5807,92,2028-02-04,Delivered,Net Banking,
+5808,19,2028-02-05,Delivered,Credit Card,
+5809,186,2028-02-06,Delivered,UPI,
+5810,147,2028-02-07,Returned,Debit Card,
+5811,156,2028-02-08,Cancelled,Cash on Delivery,
+5812,52,2028-02-09,Cancelled,Credit Card,
+5813,169,2028-02-10,Delivered,Credit Card,12
+5814,61,2028-02-11,Delivered,Net Banking,
+5815,163,2028-02-12,Delivered,Debit Card,
+5816,152,2028-02-13,Delivered,UPI,
+5817,2,2028-02-14,Returned,Debit Card,
+5818,128,2028-02-15,Shipped,Net Banking,
+5819,198,2028-02-16,Delivered,Credit Card,
+5820,31,2028-02-17,Delivered,Cash on Delivery,
+5821,119,2028-02-18,Delivered,Cash on Delivery,
+5822,65,2028-02-19,Cancelled,Debit Card,
+5823,104,2028-02-20,Delivered,UPI,
+5824,89,2028-02-21,Cancelled,Credit Card,11
+5825,124,2028-02-22,Delivered,Credit Card,
+5826,170,2028-02-23,Delivered,UPI,
+5827,142,2028-02-24,Cancelled,Net Banking,
+5828,78,2028-02-25,Delivered,Debit Card,
+5829,101,2028-02-26,Delivered,UPI,
+5830,179,2028-02-27,Delivered,UPI,
+5831,87,2028-02-28,Delivered,UPI,
+5832,58,2028-02-29,Delivered,UPI,
+5833,123,2028-03-01,Returned,UPI,12
+5834,23,2028-03-02,Delivered,Net Banking,
+5835,199,2028-03-03,Cancelled,UPI,
+5836,106,2028-03-04,Delivered,Credit Card,
+5837,5,2028-03-05,Delivered,UPI,12
+5838,13,2028-03-06,Shipped,Credit Card,
+5839,143,2028-03-07,Shipped,Credit Card,11
+5840,160,2028-03-08,Delivered,Debit Card,
+5841,146,2028-03-09,Delivered,UPI,
+5842,58,2028-03-10,Delivered,Cash on Delivery,
+5843,52,2028-03-11,Delivered,Debit Card,
+5844,101,2028-03-12,Delivered,UPI,
+5845,29,2028-03-13,Cancelled,Cash on Delivery,
+5846,62,2028-03-14,Delivered,UPI,
+5847,141,2028-03-15,Delivered,UPI,
+5848,65,2028-03-16,Cancelled,Debit Card,11
+5849,99,2028-03-17,Cancelled,UPI,
+5850,57,2028-03-18,Delivered,Net Banking,
+5851,164,2028-03-19,Cancelled,UPI,11
+5852,184,2028-03-20,Delivered,Debit Card,10
+5853,150,2028-03-21,Delivered,Cash on Delivery,6
+5854,181,2028-03-22,Delivered,Cash on Delivery,
+5855,183,2028-03-23,Delivered,Credit Card,9
+5856,141,2028-03-24,Delivered,UPI,
+5857,61,2028-03-25,Delivered,Credit Card,
+5858,23,2028-03-26,Shipped,UPI,
+5859,119,2028-03-27,Delivered,Credit Card,
+5860,116,2028-03-28,Delivered,Credit Card,
+5861,186,2028-03-29,Delivered,Cash on Delivery,
+5862,61,2028-03-30,Delivered,UPI,
+5863,98,2028-03-31,Shipped,Debit Card,
+5864,45,2028-04-01,Delivered,UPI,
+5865,11,2028-04-02,Delivered,UPI,
+5866,105,2028-04-03,Delivered,Credit Card,
+5867,198,2028-04-04,Delivered,Cash on Delivery,
+5868,187,2028-04-05,Returned,Net Banking,12
+5869,35,2028-04-06,Delivered,UPI,12
+5870,111,2028-04-07,Delivered,UPI,
+5871,38,2028-04-08,Delivered,Credit Card,
+5872,114,2028-04-09,Delivered,Cash on Delivery,
+5873,116,2028-04-10,Delivered,UPI,
+5874,30,2028-04-11,Delivered,Debit Card,
+5875,8,2028-04-12,Delivered,UPI,
+5876,46,2028-04-13,Delivered,UPI,
+5877,146,2028-04-14,Returned,Cash on Delivery,11
+5878,17,2028-04-15,Delivered,UPI,10
+5879,174,2028-04-16,Delivered,Credit Card,
+5880,169,2028-04-17,Delivered,Debit Card,
+5881,152,2028-04-18,Cancelled,Credit Card,
+5882,101,2028-04-19,Delivered,UPI,
+5883,109,2028-04-20,Delivered,Cash on Delivery,12
+5884,29,2028-04-21,Delivered,Debit Card,
+5885,21,2028-04-22,Cancelled,UPI,
+5886,179,2028-04-23,Delivered,UPI,
+5887,176,2028-04-24,Cancelled,Credit Card,10
+5888,76,2028-04-25,Cancelled,Debit Card,
+5889,149,2028-04-26,Delivered,UPI,
+5890,102,2028-04-27,Shipped,UPI,4
+5891,105,2028-04-28,Shipped,UPI,
+5892,169,2028-04-29,Delivered,Credit Card,
+5893,31,2028-04-30,Delivered,Net Banking,
+5894,58,2028-05-01,Delivered,Cash on Delivery,
+5895,88,2028-05-02,Delivered,Cash on Delivery,8
+5896,192,2028-05-03,Delivered,UPI,
+5897,114,2028-05-04,Delivered,Debit Card,
+5898,64,2028-05-05,Delivered,UPI,
+5899,116,2028-05-06,Delivered,Net Banking,
+5900,52,2028-05-07,Delivered,Credit Card,9
+5901,147,2028-05-08,Delivered,UPI,11
+5902,188,2028-05-09,Delivered,Cash on Delivery,
+5903,150,2028-05-10,Delivered,Debit Card,11
+5904,173,2028-05-11,Delivered,UPI,12
+5905,84,2028-05-12,Delivered,Credit Card,12
+5906,98,2028-05-13,Delivered,UPI,
+5907,166,2028-05-14,Delivered,Credit Card,
+5908,15,2028-05-15,Delivered,Credit Card,9
+5909,29,2028-05-16,Delivered,Credit Card,
+5910,128,2028-05-17,Delivered,Cash on Delivery,
+5911,89,2028-05-18,Delivered,UPI,6
+5912,123,2028-05-19,Delivered,Credit Card,12
+5913,49,2028-05-20,Delivered,Debit Card,
+5914,147,2028-05-21,Delivered,Net Banking,12
+5915,61,2028-05-22,Cancelled,UPI,
+5916,193,2028-05-23,Delivered,Cash on Delivery,
+5917,191,2028-05-24,Shipped,Credit Card,12
+5918,89,2028-05-25,Delivered,Net Banking,4
+5919,156,2028-05-26,Returned,Debit Card,9
+5920,93,2028-05-27,Delivered,Cash on Delivery,
+5921,152,2028-05-28,Delivered,UPI,6
+5922,173,2028-05-29,Delivered,Credit Card,
+5923,140,2028-05-30,Delivered,UPI,
+5924,47,2028-05-31,Delivered,UPI,
+5925,79,2028-06-01,Returned,Credit Card,
+5926,67,2028-06-02,Cancelled,UPI,
+5927,68,2028-06-03,Delivered,Credit Card,
+5928,11,2028-06-04,Shipped,Credit Card,
+5929,194,2028-06-05,Delivered,Credit Card,
+5930,66,2028-06-06,Delivered,UPI,
+5931,144,2028-06-07,Delivered,UPI,
+5932,167,2028-06-08,Shipped,Debit Card,
+5933,158,2028-06-09,Delivered,Net Banking,
+5934,4,2028-06-10,Delivered,UPI,12
+5935,31,2028-06-11,Delivered,Credit Card,
+5936,28,2028-06-12,Cancelled,Debit Card,
+5937,34,2028-06-13,Delivered,UPI,10
+5938,149,2028-06-14,Delivered,Cash on Delivery,
+5939,133,2028-06-15,Returned,Cash on Delivery,
+5940,49,2028-06-16,Delivered,UPI,
+5941,88,2028-06-17,Delivered,Cash on Delivery,
+5942,38,2028-06-18,Delivered,Debit Card,
+5943,51,2028-06-19,Delivered,UPI,
+5944,167,2028-06-20,Delivered,Credit Card,12
+5945,30,2028-06-21,Delivered,Cash on Delivery,
+5946,40,2028-06-22,Returned,Debit Card,
+5947,38,2028-06-23,Returned,UPI,10
+5948,23,2028-06-24,Delivered,Net Banking,6
+5949,158,2028-06-25,Delivered,Net Banking,11
+5950,2,2028-06-26,Delivered,UPI,
+5951,199,2028-06-27,Cancelled,Credit Card,
+5952,40,2028-06-28,Delivered,Debit Card,10
+5953,8,2028-06-29,Returned,UPI,10
+5954,179,2028-06-30,Delivered,UPI,7
+5955,183,2028-07-01,Delivered,UPI,
+5956,126,2028-07-02,Delivered,Cash on Delivery,
+5957,175,2028-07-03,Delivered,UPI,
+5958,142,2028-07-04,Delivered,Credit Card,10
+5959,164,2028-07-05,Cancelled,UPI,
+5960,30,2028-07-06,Delivered,Cash on Delivery,
+5961,172,2028-07-07,Cancelled,Debit Card,
+5962,153,2028-07-08,Delivered,UPI,
+5963,73,2028-07-09,Delivered,Cash on Delivery,
+5964,180,2028-07-10,Delivered,UPI,
+5965,142,2028-07-11,Returned,Credit Card,
+5966,70,2028-07-12,Cancelled,UPI,
+5967,48,2028-07-13,Delivered,UPI,
+5968,19,2028-07-14,Shipped,UPI,
+5969,177,2028-07-15,Delivered,Debit Card,
+5970,72,2028-07-16,Delivered,Net Banking,
+5971,106,2028-07-17,Delivered,Debit Card,
+5972,7,2028-07-18,Delivered,Debit Card,
+5973,15,2028-07-19,Delivered,Net Banking,
+5974,164,2028-07-20,Delivered,UPI,11
+5975,99,2028-07-21,Delivered,Net Banking,
+5976,145,2028-07-22,Delivered,UPI,8
+5977,164,2028-07-23,Returned,Cash on Delivery,
+5978,4,2028-07-24,Delivered,UPI,
+5979,2,2028-07-25,Shipped,Credit Card,
+5980,46,2028-07-26,Returned,UPI,
+5981,133,2028-07-27,Delivered,Credit Card,
+5982,84,2028-07-28,Delivered,UPI,
+5983,79,2028-07-29,Delivered,UPI,
+5984,99,2028-07-30,Delivered,UPI,
+5985,86,2028-07-31,Delivered,Debit Card,
+5986,181,2028-08-01,Shipped,Debit Card,
+5987,125,2028-08-02,Delivered,UPI,
+5988,19,2028-08-03,Delivered,UPI,
+5989,146,2028-08-04,Returned,UPI,
+5990,161,2028-08-05,Delivered,UPI,
+5991,173,2028-08-06,Delivered,Debit Card,11
+5992,167,2028-08-07,Delivered,Credit Card,
+5993,160,2028-08-08,Delivered,Credit Card,10
+5994,119,2028-08-09,Delivered,Debit Card,
+5995,22,2028-08-10,Delivered,UPI,
+5996,130,2028-08-11,Delivered,Debit Card,9
+5997,119,2028-08-12,Delivered,UPI,12
+5998,30,2028-08-13,Delivered,UPI,12
+5999,162,2028-08-14,Delivered,UPI,
+6000,52,2028-08-15,Returned,UPI,
